@@ -1,0 +1,1734 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 0.0,
+            "end": 3.72,
+            "text": " What happened? You guys are back in Sigma Web Development course."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 3.72,
+            "end": 7.28,
+            "text": " I am really happy that you guys have given so much love to this course."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 7.28,
+            "end": 9.36,
+            "text": " You guys like this high energy."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 9.36,
+            "end": 13.120000000000001,
+            "text": " Because for Sigma Free course, this is the likes of Sigma Chats."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 13.120000000000001,
+            "end": 15.6,
+            "text": " In today's video, I will explain to you guys basic structure."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 15.6,
+            "end": 17.6,
+            "text": " I will explain to you guys in a website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 17.6,
+            "end": 20.88,
+            "text": " In that website, you guys will learn a mobile trick."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 20.88,
+            "end": 25.76,
+            "text": " You will learn that you can preview your phone from your website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 25.76,
+            "end": 30.560000000000002,
+            "text": " You guys can tell me in the comments section that you can get HTML or not."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 30.560000000000002,
+            "end": 32.64,
+            "text": " That will help me structure this course better."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 32.64,
+            "end": 35.480000000000004,
+            "text": " In this video, I will explain the impact of 4GBD."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 35.480000000000004,
+            "end": 38.44,
+            "text": " Because it is very fast about 4GBD."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 38.44,
+            "end": 41.08,
+            "text": " In the coming videos, I will also give you guys quizzes."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 41.08,
+            "end": 44.32,
+            "text": " So learn this video carefully and understand all the concepts."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 44.32,
+            "end": 47.28,
+            "text": " Let's go to the computer screen and let's roll the internet."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 55.839999999999996,
+            "end": 57.839999999999996,
+            "text": " So guys, I am in the computer screen."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 57.839999999999996,
+            "end": 61.64,
+            "text": " Now we will talk about how to use the object text,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 61.64,
+            "end": 64.48,
+            "text": " the structure of the object text."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 64.48,
+            "end": 69.12,
+            "text": " So here, I will make a new folder in my folder."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 69.12,
+            "end": 73.64,
+            "text": " I will open the video and click on the open width code."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 73.64,
+            "end": 77.52,
+            "text": " And you guys can see that my theme is blue color."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 77.52,
+            "end": 79.75999999999999,
+            "text": " And many people said that blue is not good."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 79.75999999999999,
+            "end": 82.08,
+            "text": " Look, the theme is the choice of your choice."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 82.08,
+            "end": 84.08,
+            "text": " If you want to change the color theme,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 84.08,
+            "end": 86.64,
+            "text": " then you can change the color theme."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 86.64,
+            "end": 88.64,
+            "text": " I will use the dark color of the grid up."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 88.64,
+            "end": 90.64,
+            "text": " You can use dark color."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 90.64,
+            "end": 93.92,
+            "text": " For a new file, I will add index.html."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 93.92,
+            "end": 95.67999999999999,
+            "text": " We already talked about this."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 95.67999999999999,
+            "end": 99.36,
+            "text": " Here, I will write the title of the page and the content."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 99.36,
+            "end": 102.32,
+            "text": " And then I will use the link tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 102.32,
+            "end": 106.32,
+            "text": " I can use the MET and write the style.css."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 106.32,
+            "end": 109.52,
+            "text": " That's why I am taking it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 109.52,
+            "end": 112.8,
+            "text": " And if I write the script.js here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 112.88,
+            "end": 115.36,
+            "text": " And then I will write the alert from the alert."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 115.36,
+            "end": 116.96,
+            "text": " So I will not tell you the exact same thing."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 116.96,
+            "end": 119.44,
+            "text": " Here, I have put the script tag here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 119.44,
+            "end": 121.84,
+            "text": " I have just put the script in the body."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 121.84,
+            "end": 125.6,
+            "text": " Then I will put the script in the form of the script.js."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 125.6,
+            "end": 128.56,
+            "text": " And then I will click here and open width browser."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 128.56,
+            "end": 129.76,
+            "text": " So this will come here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 129.76,
+            "end": 132.64,
+            "text": " And if I write the background red here, then it will be red."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 132.64,
+            "end": 134.07999999999998,
+            "text": " I will not tell you all this."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 134.07999999999998,
+            "end": 136.64,
+            "text": " Because I have already told you guys."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 136.64,
+            "end": 140.56,
+            "text": " I will tell you guys now that what is the structure of this structure?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 140.56,
+            "end": 141.84,
+            "text": " Why did you write so much?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 141.92000000000002,
+            "end": 143.44,
+            "text": " This is a doubt."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 143.44,
+            "end": 146.24,
+            "text": " We can write the title and the content directly."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 146.24,
+            "end": 148.24,
+            "text": " What is the need to write so much?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 148.24,
+            "end": 150.72,
+            "text": " So I will tell you how much you need to write."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 150.72,
+            "end": 151.68,
+            "text": " I will reload it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 151.68,
+            "end": 153.28,
+            "text": " Look, the content here is here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 153.28,
+            "end": 155.44,
+            "text": " It is red here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 155.44,
+            "end": 158.08,
+            "text": " Now you will see that I need to reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 158.08,
+            "end": 160.92000000000002,
+            "text": " Some people ask me why to reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 160.92000000000002,
+            "end": 163.12,
+            "text": " When I reload the page already."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 163.12,
+            "end": 164.72,
+            "text": " So I changed the CSS file."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 164.72,
+            "end": 166.48000000000002,
+            "text": " When I change CSS file,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 166.48000000000002,
+            "end": 168.32,
+            "text": " I need to reload at the time."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 168.32,
+            "end": 170.64000000000001,
+            "text": " If you are using HTML file, you are changing it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 170.64,
+            "end": 174.48,
+            "text": " You will not need to reload the changes of HTML file."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 174.48,
+            "end": 178.79999999999998,
+            "text": " Now I will come back and I will explain."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 178.79999999999998,
+            "end": 180.64,
+            "text": " This is a basic structure."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 180.64,
+            "end": 181.76,
+            "text": " We write HTML website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 181.76,
+            "end": 184.07999999999998,
+            "text": " First of all, we write the doc type HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 184.07999999999998,
+            "end": 185.67999999999998,
+            "text": " Then write HTML tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 185.67999999999998,
+            "end": 188.48,
+            "text": " Look, this HTML tag is opening tag or closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 188.48,
+            "end": 190.88,
+            "text": " This is the opening tag of the body or closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 190.88,
+            "end": 193.27999999999997,
+            "text": " This is the opening tag or closing tag of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 193.27999999999997,
+            "end": 195.92,
+            "text": " This is the content of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 195.92,
+            "end": 199.27999999999997,
+            "text": " HTML content is the content of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 199.28,
+            "end": 202.8,
+            "text": " The title content is the content of the head."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 202.8,
+            "end": 204.8,
+            "text": " Now what is the content of the head?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 204.8,
+            "end": 207.2,
+            "text": " The head is a self closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 207.2,
+            "end": 208.64,
+            "text": " There are two types of tags in HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 208.64,
+            "end": 209.68,
+            "text": " One is self closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 209.68,
+            "end": 211.04,
+            "text": " And the other is the pair tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 211.04,
+            "end": 212.24,
+            "text": " What is the pair tag?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 212.24,
+            "end": 214.88,
+            "text": " The opening tag is the closing tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 214.88,
+            "end": 216.88,
+            "text": " This is the basic structure HTML website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 216.88,
+            "end": 219.92000000000002,
+            "text": " Now you will see that background red is the background red."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 219.92000000000002,
+            "end": 221.12,
+            "text": " This is the background red."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 221.12,
+            "end": 222.32,
+            "text": " This is the background red."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 222.32,
+            "end": 226.16,
+            "text": " If I remove the CSS file from here and say it quickly."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 226.16,
+            "end": 227.68,
+            "text": " What will I say?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 227.84,
+            "end": 229.28,
+            "text": " Remove it quickly."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 229.28,
+            "end": 231.44,
+            "text": " And as I will say it quickly."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 231.44,
+            "end": 232.64000000000001,
+            "text": " I will have to remove it from here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 232.64000000000001,
+            "end": 233.68,
+            "text": " I will reload the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 233.68,
+            "end": 235.44,
+            "text": " You can see here that it is removed."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 235.44,
+            "end": 237.76000000000002,
+            "text": " In this way, I can also say JavaScript."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 237.76000000000002,
+            "end": 239.28,
+            "text": " Remove it quickly."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 239.28,
+            "end": 241.28,
+            "text": " You can see that I have also become an alert."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 241.28,
+            "end": 242.08,
+            "text": " Okay."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 242.08,
+            "end": 243.84,
+            "text": " So you can also reload it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 243.84,
+            "end": 244.88,
+            "text": " So this is an alert."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 244.88,
+            "end": 249.20000000000002,
+            "text": " This HTML content in CSS and JavaScript was added."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 249.20000000000002,
+            "end": 252.8,
+            "text": " This is additionally CSS and JavaScript functionalities."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 252.8,
+            "end": 255.60000000000002,
+            "text": " We used this HTML page to link it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 255.6,
+            "end": 257.6,
+            "text": " And I already told you about the title tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 257.6,
+            "end": 260.0,
+            "text": " This is used to set the page title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 260.0,
+            "end": 263.2,
+            "text": " Now it is not necessary to give you the title here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 263.2,
+            "end": 266.4,
+            "text": " The search engines use this."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 266.4,
+            "end": 268.4,
+            "text": " The search engines are Google."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 268.4,
+            "end": 271.6,
+            "text": " If you will write here code with Harry HTML."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 271.6,
+            "end": 274.8,
+            "text": " So code with Harry's HTML introduction, HTML working."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 274.8,
+            "end": 276.8,
+            "text": " All the titles I have added are in the background."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 276.8,
+            "end": 280.0,
+            "text": " You can see here the HTML introduction is the title of the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 280.0,
+            "end": 284.8,
+            "text": " So these titles are used in search engines and parsed."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 284.8,
+            "end": 286.8,
+            "text": " Now I will change the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 286.8,
+            "end": 288.8,
+            "text": " So HTML working is the title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 288.8,
+            "end": 290.8,
+            "text": " Now I will change the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 290.8,
+            "end": 292.8,
+            "text": " You can see here the HTML installation is the title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 292.8,
+            "end": 294.8,
+            "text": " So titles are changed."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 294.8,
+            "end": 298.8,
+            "text": " As I will change it, it will be changed."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 298.8,
+            "end": 300.8,
+            "text": " As you can see."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 300.8,
+            "end": 304.8,
+            "text": " So HTML pages have not been used only for title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 304.8,
+            "end": 306.8,
+            "text": " You can see here."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 306.8,
+            "end": 308.8,
+            "text": " This is also used in SEO."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 308.8,
+            "end": 310.8,
+            "text": " And let's tell you what is the content in the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 310.8,
+            "end": 312.8,
+            "text": " These people describe the page content."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 312.8,
+            "end": 314.8,
+            "text": " So I am knowing what is the HTML execution."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 314.8,
+            "end": 316.8,
+            "text": " What is the HTML execution?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 316.8,
+            "end": 318.8,
+            "text": " How does HTML execute?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 318.8,
+            "end": 320.8,
+            "text": " So the title of the page is very good."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 320.8,
+            "end": 322.8,
+            "text": " So we will make a website from any framework."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 322.8,
+            "end": 324.8,
+            "text": " We will change the page title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 324.8,
+            "end": 326.8,
+            "text": " Now here the head section."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 326.8,
+            "end": 328.8,
+            "text": " The title of the page is the metadata."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 328.8,
+            "end": 330.8,
+            "text": " You can see the title."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 330.8,
+            "end": 332.8,
+            "text": " And you can see the link to the conscript."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 332.8,
+            "end": 334.8,
+            "text": " You can see the link to the conscript."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 334.8,
+            "end": 336.8,
+            "text": " And also the meta tags."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 336.8,
+            "end": 338.8,
+            "text": " I will tell you about them."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 338.8,
+            "end": 340.8,
+            "text": " The meta tags are basically the document."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 340.8,
+            "end": 344.8,
+            "text": " HTML document is about the description."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 344.8,
+            "end": 348.8,
+            "text": " The meta description is a very important keyword."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 348.8,
+            "end": 350.8,
+            "text": " You can write it in the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 350.8,
+            "end": 354.8,
+            "text": " If you go to my website, you will get a view of the page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 354.8,
+            "end": 358.8,
+            "text": " The meta description tag is in the video."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 358.8,
+            "end": 362.8,
+            "text": " You can see the meta description tag."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 362.8,
+            "end": 366.8,
+            "text": " If you talk about Google, the meta description is in the video."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 366.8,
+            "end": 368.8,
+            "text": " I want to show you the document."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 368.8,
+            "end": 372.8,
+            "text": " The document is in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 372.8,
+            "end": 374.8,
+            "text": " The tag is in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 374.8,
+            "end": 376.8,
+            "text": " The tag is in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 376.8,
+            "end": 378.8,
+            "text": " The tag is in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 378.8,
+            "end": 380.8,
+            "text": " You can also put the tag in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 380.8,
+            "end": 384.8,
+            "text": " And what differences will I talk about in the course?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 384.8,
+            "end": 388.8,
+            "text": " I used the link to use CSS."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 388.8,
+            "end": 392.8,
+            "text": " The main content of the page is the main content."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 392.8,
+            "end": 396.8,
+            "text": " The content of the page is the body."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 396.8,
+            "end": 400.8,
+            "text": " You can also put the body in the header."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 400.8,
+            "end": 402.8,
+            "text": " And the script will be executed."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 402.8,
+            "end": 406.8,
+            "text": " Now, what will happen to the head and script?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 406.8,
+            "end": 408.8,
+            "text": " I will tell you in the next course."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 408.8,
+            "end": 410.8,
+            "text": " This is a basic structure of HTML website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 410.8,
+            "end": 412.8,
+            "text": " The language is equal to ENC."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 412.8,
+            "end": 416.8,
+            "text": " The language is equal to ENC."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 416.8,
+            "end": 418.8,
+            "text": " The language is the value of ENC."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 418.8,
+            "end": 420.8,
+            "text": " The key value pairs are used."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 420.8,
+            "end": 424.8,
+            "text": " In the meta tag, the name is equal to description."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 424.8,
+            "end": 426.8,
+            "text": " The name is equal to description is attribute."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 426.8,
+            "end": 428.8,
+            "text": " And you will hover on VS Code."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 428.8,
+            "end": 430.8,
+            "text": " You will hover on VS Code."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 430.8,
+            "end": 432.8,
+            "text": " I said in the name."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 432.8,
+            "end": 434.8,
+            "text": " I said in the name, how to use attribute."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 434.8,
+            "end": 438.8,
+            "text": " Now, what is the content of the body?"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 438.8,
+            "end": 440.8,
+            "text": " The HTML is copied."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 440.8,
+            "end": 442.8,
+            "text": " The HTML is copied."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 442.8,
+            "end": 444.8,
+            "text": " The HTML is copied."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 444.8,
+            "end": 446.8,
+            "text": " The HTML is copied."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 446.8,
+            "end": 450.8,
+            "text": " You can copy the HTML in the HTML page."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 450.8,
+            "end": 452.8,
+            "text": " And you will modify it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 452.8,
+            "end": 454.8,
+            "text": " It is very important to copy."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 454.8,
+            "end": 458.8,
+            "text": " As a senior, I would like to know where to copy and when to copy."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 458.8,
+            "end": 462.8,
+            "text": " I am not saying it's sarcastic."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 462.8,
+            "end": 466.8,
+            "text": " The thing is that you have to type it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 466.8,
+            "end": 468.8,
+            "text": " You will prefer it."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 468.8,
+            "end": 470.8,
+            "text": " Because this change is going to happen."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 470.8,
+            "end": 472.8,
+            "text": " The form will stay there."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 472.8,
+            "end": 474.8,
+            "text": " And if you copy paste, your time will be saved."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 474.8,
+            "end": 478.8,
+            "text": " Then you have to pay the innovation where you can't copy paste."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 478.8,
+            "end": 484.8,
+            "text": " So as a sigma rule, you will have to copy paste the copy paste"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 484.8,
+            "end": 489.8,
+            "text": " and where you have to pay the copy paste, you will have to save time and pay the copy."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 491.8,
+            "end": 496.8,
+            "text": " The most important part of being a senior software developer is to where to copy paste from,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 496.8,
+            "end": 501.8,
+            "text": " which stack overflow question to copy paste from, and how to paste it from where copyright code was added."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 501.8,
+            "end": 504.8,
+            "text": " You will understand everything in 2015-25-25."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 504.8,
+            "end": 507.8,
+            "text": " This is my copyright statement."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 507.8,
+            "end": 512.8,
+            "text": " I will tell you a technique that you will develop on this website."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 512.8,
+            "end": 516.8,
+            "text": " You can check it in this mobile."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 516.8,
+            "end": 518.8,
+            "text": " Listen carefully to the steps."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 518.8,
+            "end": 520.8,
+            "text": " Click right to open terminal."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 520.8,
+            "end": 522.8,
+            "text": " And if you can open IP config."
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 522.8,
+            "end": 525.8,
+            "text": " If you open the command prompt or power shell,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 525.8,
+            "end": 528.8,
+            "text": " You will see IPv4 address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 528.8,
+            "end": 531.8,
+            "text": " 1 9 2 1 6 8 1 1 9"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 531.8,
+            "end": 534.8,
+            "text": " I will copy this IP address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 534.8,
+            "end": 536.8,
+            "text": " I will copy this IPv4 address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 536.8,
+            "end": 538.8,
+            "text": " And I will write in my settings"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 538.8,
+            "end": 540.8,
+            "text": " Live preview"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 540.8,
+            "end": 542.8,
+            "text": " This local IP host address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 542.8,
+            "end": 546.8,
+            "text": " I will write this on the place where I will write my IP address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 546.8,
+            "end": 549.8,
+            "text": " And after doing this, I will restart my VS"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 549.8,
+            "end": 552.8,
+            "text": " You will have to ensure that"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 552.8,
+            "end": 555.8,
+            "text": " You can go to your Wi-Fi settings"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 555.8,
+            "end": 558.8,
+            "text": " You can use the private network"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 558.8,
+            "end": 561.8,
+            "text": " You can use the private network"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 561.8,
+            "end": 564.8,
+            "text": " And you can use the private network"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 564.8,
+            "end": 567.8,
+            "text": " And you will have to show the show"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 567.8,
+            "end": 570.8,
+            "text": " You will get a slash index.html"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 570.8,
+            "end": 573.8,
+            "text": " I can use this IP address"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 573.8,
+            "end": 576.8,
+            "text": " I will put it in here"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 576.8,
+            "end": 578.8,
+            "text": " I will put it in 1 9 2 0.168 0.199 0.5000"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 578.8,
+            "end": 580.8,
+            "text": " You can use it for 3000"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 580.8,
+            "end": 582.8,
+            "text": " And you can check the messages"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 582.8,
+            "end": 584.8,
+            "text": " I will make this video to now"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 584.8,
+            "end": 586.8,
+            "text": " You need to check me"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 586.8,
+            "end": 588.92,
+            "text": " I will give you your source,"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 588.92,
+            "end": 590.8199999999999,
+            "text": " You can use it for 1000 nm"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 590.8199999999999,
+            "end": 592.8,
+            "text": " or to spend with your Chrome Expo"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 592.8,
+            "end": 594.8,
+            "text": " You will charge the price"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 594.8,
+            "end": 597.8,
+            "text": " I'll cover it home"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 598.8,
+            "end": 600.78,
+            "text": " It says data"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 600.78,
+            "end": 602.78,
+            "text": " Because of this presentation"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 602.78,
+            "end": 604.78,
+            "text": " You can collect data"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 604.78,
+            "end": 607.5,
+            "text": " Similarly, I announced"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 607.5,
+            "end": 610.5,
+            "text": " I have reviewed my course and I have told you in the last video"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 610.5,
+            "end": 611.5,
+            "text": " Please review it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 611.5,
+            "end": 613.5,
+            "text": " I have put a initial review and I have not seen a course"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 613.5,
+            "end": 615.5,
+            "text": " You write it down and then you will know the initial review"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 615.5,
+            "end": 619.5,
+            "text": " As you write it down, people will know what is the initial review of this course"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 619.5,
+            "end": 621.5,
+            "text": " You give me 5 stars"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 621.5,
+            "end": 623.5,
+            "text": " You will have to access the playlist description"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 623.5,
+            "end": 625.5,
+            "text": " You will have to click here and bookmark it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 625.5,
+            "end": 627.5,
+            "text": " You will have to click on star"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 627.5,
+            "end": 629.5,
+            "text": " And you will have to show the bookmarks"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 629.5,
+            "end": 633.5,
+            "text": " I have booked the sigma web development course"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 633.5,
+            "end": 634.5,
+            "text": " You can save it"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 634.5,
+            "end": 636.5,
+            "text": " I have accessed a lot of less people"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 636.5,
+            "end": 638.5,
+            "text": " I want to access all of them"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 638.5,
+            "end": 640.5,
+            "text": " Bookmark and save the playlist"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 640.5,
+            "end": 642.5,
+            "text": " So, please like the video and access the playlist"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 642.5,
+            "end": 644.5,
+            "text": " And please like the video and subscribe to my channel"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 644.5,
+            "end": 646.5,
+            "text": " Thank you so much for watching this video"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 646.5,
+            "end": 648.5,
+            "text": " And I will see you next time"
+        },
+        {
+            "number": "3",
+            "title": "Basic Structure of an HTML Website",
+            "start": 664.5,
+            "end": 666.5,
+            "text": " Bye"
+        }
+    ],
+    "text": " What happened? You guys are back in Sigma Web Development course. I am really happy that you guys have given so much love to this course. You guys like this high energy. Because for Sigma Free course, this is the likes of Sigma Chats. In today's video, I will explain to you guys basic structure. I will explain to you guys in a website. In that website, you guys will learn a mobile trick. You will learn that you can preview your phone from your website. You guys can tell me in the comments section that you can get HTML or not. That will help me structure this course better. In this video, I will explain the impact of 4GBD. Because it is very fast about 4GBD. In the coming videos, I will also give you guys quizzes. So learn this video carefully and understand all the concepts. Let's go to the computer screen and let's roll the internet. So guys, I am in the computer screen. Now we will talk about how to use the object text, the structure of the object text. So here, I will make a new folder in my folder. I will open the video and click on the open width code. And you guys can see that my theme is blue color. And many people said that blue is not good. Look, the theme is the choice of your choice. If you want to change the color theme, then you can change the color theme. I will use the dark color of the grid up. You can use dark color. For a new file, I will add index.html. We already talked about this. Here, I will write the title of the page and the content. And then I will use the link tag. I can use the MET and write the style.css. That's why I am taking it. And if I write the script.js here. And then I will write the alert from the alert. So I will not tell you the exact same thing. Here, I have put the script tag here. I have just put the script in the body. Then I will put the script in the form of the script.js. And then I will click here and open width browser. So this will come here. And if I write the background red here, then it will be red. I will not tell you all this. Because I have already told you guys. I will tell you guys now that what is the structure of this structure? Why did you write so much? This is a doubt. We can write the title and the content directly. What is the need to write so much? So I will tell you how much you need to write. I will reload it. Look, the content here is here. It is red here. Now you will see that I need to reload the page. Some people ask me why to reload the page. When I reload the page already. So I changed the CSS file. When I change CSS file, I need to reload at the time. If you are using HTML file, you are changing it. You will not need to reload the changes of HTML file. Now I will come back and I will explain. This is a basic structure. We write HTML website. First of all, we write the doc type HTML. Then write HTML tag. Look, this HTML tag is opening tag or closing tag. This is the opening tag of the body or closing tag. This is the opening tag or closing tag of the head. This is the content of the head. HTML content is the content of the head. The title content is the content of the head. Now what is the content of the head? The head is a self closing tag. There are two types of tags in HTML. One is self closing tag. And the other is the pair tag. What is the pair tag? The opening tag is the closing tag. This is the basic structure HTML website. Now you will see that background red is the background red. This is the background red. This is the background red. If I remove the CSS file from here and say it quickly. What will I say? Remove it quickly. And as I will say it quickly. I will have to remove it from here. I will reload the page. You can see here that it is removed. In this way, I can also say JavaScript. Remove it quickly. You can see that I have also become an alert. Okay. So you can also reload it. So this is an alert. This HTML content in CSS and JavaScript was added. This is additionally CSS and JavaScript functionalities. We used this HTML page to link it. And I already told you about the title tag. This is used to set the page title. Now it is not necessary to give you the title here. The search engines use this. The search engines are Google. If you will write here code with Harry HTML. So code with Harry's HTML introduction, HTML working. All the titles I have added are in the background. You can see here the HTML introduction is the title of the page. So these titles are used in search engines and parsed. Now I will change the page. So HTML working is the title. Now I will change the page. You can see here the HTML installation is the title. So titles are changed. As I will change it, it will be changed. As you can see. So HTML pages have not been used only for title. You can see here. This is also used in SEO. And let's tell you what is the content in the page. These people describe the page content. So I am knowing what is the HTML execution. What is the HTML execution? How does HTML execute? So the title of the page is very good. So we will make a website from any framework. We will change the page title. Now here the head section. The title of the page is the metadata. You can see the title. And you can see the link to the conscript. You can see the link to the conscript. And also the meta tags. I will tell you about them. The meta tags are basically the document. HTML document is about the description. The meta description is a very important keyword. You can write it in the page. If you go to my website, you will get a view of the page. The meta description tag is in the video. You can see the meta description tag. If you talk about Google, the meta description is in the video. I want to show you the document. The document is in the header. The tag is in the header. The tag is in the header. The tag is in the header. You can also put the tag in the header. And what differences will I talk about in the course? I used the link to use CSS. The main content of the page is the main content. The content of the page is the body. You can also put the body in the header. And the script will be executed. Now, what will happen to the head and script? I will tell you in the next course. This is a basic structure of HTML website. The language is equal to ENC. The language is equal to ENC. The language is the value of ENC. The key value pairs are used. In the meta tag, the name is equal to description. The name is equal to description is attribute. And you will hover on VS Code. You will hover on VS Code. I said in the name. I said in the name, how to use attribute. Now, what is the content of the body? The HTML is copied. The HTML is copied. The HTML is copied. The HTML is copied. You can copy the HTML in the HTML page. And you will modify it. It is very important to copy. As a senior, I would like to know where to copy and when to copy. I am not saying it's sarcastic. The thing is that you have to type it. You will prefer it. Because this change is going to happen. The form will stay there. And if you copy paste, your time will be saved. Then you have to pay the innovation where you can't copy paste. So as a sigma rule, you will have to copy paste the copy paste and where you have to pay the copy paste, you will have to save time and pay the copy. The most important part of being a senior software developer is to where to copy paste from, which stack overflow question to copy paste from, and how to paste it from where copyright code was added. You will understand everything in 2015-25-25. This is my copyright statement. I will tell you a technique that you will develop on this website. You can check it in this mobile. Listen carefully to the steps. Click right to open terminal. And if you can open IP config. If you open the command prompt or power shell, You will see IPv4 address 1 9 2 1 6 8 1 1 9 I will copy this IP address I will copy this IPv4 address And I will write in my settings Live preview This local IP host address I will write this on the place where I will write my IP address And after doing this, I will restart my VS You will have to ensure that You can go to your Wi-Fi settings You can use the private network You can use the private network And you can use the private network And you will have to show the show You will get a slash index.html I can use this IP address I will put it in here I will put it in 1 9 2 0.168 0.199 0.5000 You can use it for 3000 And you can check the messages I will make this video to now You need to check me I will give you your source, You can use it for 1000 nm or to spend with your Chrome Expo You will charge the price I'll cover it home It says data Because of this presentation You can collect data Similarly, I announced I have reviewed my course and I have told you in the last video Please review it I have put a initial review and I have not seen a course You write it down and then you will know the initial review As you write it down, people will know what is the initial review of this course You give me 5 stars You will have to access the playlist description You will have to click here and bookmark it You will have to click on star And you will have to show the bookmarks I have booked the sigma web development course You can save it I have accessed a lot of less people I want to access all of them Bookmark and save the playlist So, please like the video and access the playlist And please like the video and subscribe to my channel Thank you so much for watching this video And I will see you next time Bye"
+}

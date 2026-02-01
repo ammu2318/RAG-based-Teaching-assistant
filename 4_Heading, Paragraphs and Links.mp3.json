@@ -1,0 +1,1643 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " In today's video, I will tell you about the settings and paragraphs"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 3.2800000000000002,
+            "end": 6.38,
+            "text": " I will tell you about the anchor text"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 6.38,
+            "end": 9.84,
+            "text": " If you have found this course awesome, then like this video"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 9.84,
+            "end": 12.34,
+            "text": " Like and share it with your friends"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 12.34,
+            "end": 14.08,
+            "text": " In this video, we will make a small project"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 14.08,
+            "end": 15.64,
+            "text": " Which will be a bookmark website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 15.64,
+            "end": 20.16,
+            "text": " This bookmark website will help you to get all your favorite websites"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 20.16,
+            "end": 22.12,
+            "text": " And you will be able to use it in actual use"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 22.12,
+            "end": 23.48,
+            "text": " So let's start quickly"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 23.48,
+            "end": 26.44,
+            "text": " In the comment, click the SIGMA BATCH OP"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 26.44,
+            "end": 27.84,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 30.0,
+            "end": 40.0,
+            "text": " So guys, as you can see, I have already made my computer screen"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 40.0,
+            "end": 43.76,
+            "text": " And if you haven't even done playlist access yet, then you can access it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 43.76,
+            "end": 45.6,
+            "text": " One more thing I want to tell you guys"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 45.6,
+            "end": 49.78,
+            "text": " Is that you will go to the post-itre on the github.com slash code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 49.78,
+            "end": 52.78,
+            "text": " So you will get the Github repo of the SIGMA webda course"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 52.78,
+            "end": 55.72,
+            "text": " Now I have made all the videos of it and made a fullter"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 55.72,
+            "end": 57.6,
+            "text": " And made a completely different filter"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 57.6,
+            "end": 58.6,
+            "text": " So you will get it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 58.6,
+            "end": 61.88,
+            "text": " So you will get access from the source code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 61.88,
+            "end": 64.42,
+            "text": " And also in the description, I will put the videos of it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 64.42,
+            "end": 66.12,
+            "text": " So there is no problem with the github"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 66.12,
+            "end": 69.32000000000001,
+            "text": " Now we will make a very basic website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 69.32000000000001,
+            "end": 71.02,
+            "text": " But it will be very important for us"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 71.02,
+            "end": 73.32000000000001,
+            "text": " Because it will be our first useful website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 73.32000000000001,
+            "end": 74.8,
+            "text": " So we will not take much time"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 74.8,
+            "end": 78.98,
+            "text": " I will make a new folder in this folder"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 78.98,
+            "end": 81.06,
+            "text": " And in this case, I will put the video for it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 81.06,
+            "end": 82.16,
+            "text": " Because it is our fourth video"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 82.16,
+            "end": 83.92,
+            "text": " So I will make it like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 83.92,
+            "end": 86.48,
+            "text": " And then I will click on the open with code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 86.48,
+            "end": 88.48,
+            "text": " So that the folder is in our VS code"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 88.48,
+            "end": 90.16,
+            "text": " After doing this, I will do the same"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 90.16,
+            "end": 91.46000000000001,
+            "text": " Which we always do"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 91.46000000000001,
+            "end": 93.96000000000001,
+            "text": " Index.html, main.css"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 93.96000000000001,
+            "end": 96.48,
+            "text": " Here is Style.css and with that"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 96.48,
+            "end": 98.0,
+            "text": " Script.js"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 98.0,
+            "end": 99.76,
+            "text": " These are the three files we usually make"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 99.76,
+            "end": 101.88,
+            "text": " If I write CSS, I will write here and write script"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 101.88,
+            "end": 102.88,
+            "text": " I will write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 102.88,
+            "end": 106.28,
+            "text": " But for now, I will write some things here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 106.28,
+            "end": 107.78,
+            "text": " In the document"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 107.78,
+            "end": 109.52000000000001,
+            "text": " My bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 109.52000000000001,
+            "end": 111.64,
+            "text": " Okay, I will make the bookmark website"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 111.64,
+            "end": 113.42,
+            "text": " And I will write code with that"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 113.96000000000001,
+            "end": 115.7,
+            "text": " So all the titles you will see"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 115.7,
+            "end": 116.88,
+            "text": " Now I will write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 116.88,
+            "end": 117.48,
+            "text": " H1"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 117.48,
+            "end": 118.72,
+            "text": " What happens with H1?"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 118.72,
+            "end": 122.08,
+            "text": " You can write it in your web page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 122.08,
+            "end": 123.48,
+            "text": " We talked about basic structure"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 123.48,
+            "end": 125.48,
+            "text": " We said that it is HTML page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 125.48,
+            "end": 127.08,
+            "text": " HTML is equal to EN"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 127.08,
+            "end": 129.24,
+            "text": " In EN, it is the value of the attribute"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 129.24,
+            "end": 131.76,
+            "text": " In English, this is the content"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 131.76,
+            "end": 132.8,
+            "text": " Search engines"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 132.8,
+            "end": 135.64,
+            "text": " Or if any web page is linked"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 135.64,
+            "end": 137.36,
+            "text": " It will know that in English"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 137.36,
+            "end": 140.08,
+            "text": " It can parse this web page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 140.08,
+            "end": 143.96,
+            "text": " It will also know that your web page is in English"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 143.96,
+            "end": 145.16000000000003,
+            "text": " Now here is the head"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 145.16000000000003,
+            "end": 146.44000000000003,
+            "text": " Which is the metadata"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 146.44000000000003,
+            "end": 147.4,
+            "text": " Which is the title"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 147.4,
+            "end": 148.24,
+            "text": " Which is the page"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 148.24,
+            "end": 149.68,
+            "text": " Which is the link of CSS"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 149.68,
+            "end": 150.96,
+            "text": " All this information"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 150.96,
+            "end": 152.68,
+            "text": " Body is the main content"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 152.68,
+            "end": 155.04000000000002,
+            "text": " Body is the tag to put the heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 155.04000000000002,
+            "end": 156.04000000000002,
+            "text": " Which is called H1"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 156.04000000000002,
+            "end": 157.92000000000002,
+            "text": " And I will write it in my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 157.92000000000002,
+            "end": 158.96,
+            "text": " So if I write here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 158.96,
+            "end": 159.72000000000003,
+            "text": " My bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 159.72000000000003,
+            "end": 161.68,
+            "text": " So we will write this H1 tag"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 161.68,
+            "end": 164.24,
+            "text": " And if I want to live here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 164.24,
+            "end": 165.4,
+            "text": " I will click here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 165.4,
+            "end": 167.24,
+            "text": " And after that I will open it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 167.24,
+            "end": 168.36,
+            "text": " I will do this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 168.36,
+            "end": 170.36,
+            "text": " And show it to my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 170.36,
+            "end": 172.36,
+            "text": " Now H1 should always use it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 172.36,
+            "end": 174.36,
+            "text": " I wrote it directly in my bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 174.36,
+            "end": 176.36,
+            "text": " Because I will tell the browser"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 176.36,
+            "end": 177.36,
+            "text": " This is my heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 177.36,
+            "end": 179.36,
+            "text": " And this is my first level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 179.36,
+            "end": 181.36,
+            "text": " Now I want to write in my bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 181.36,
+            "end": 182.36,
+            "text": " In two ways"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 182.36,
+            "end": 183.36,
+            "text": " I want to write a main bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 183.36,
+            "end": 184.36,
+            "text": " And a secondary bookmark"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 184.36,
+            "end": 185.36,
+            "text": " So I will use H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 185.36,
+            "end": 187.36,
+            "text": " I mean the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 187.36,
+            "end": 188.36,
+            "text": " So if you wrote it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 188.36,
+            "end": 189.36,
+            "text": " If you have used Microsoft Word"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 189.36,
+            "end": 191.36,
+            "text": " You will know what H1H2 is"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 191.36,
+            "end": 192.36,
+            "text": " But if you don't know"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 192.36,
+            "end": 194.36,
+            "text": " I will tell you H1 is your main level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 194.36,
+            "end": 196.36,
+            "text": " And the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 196.36,
+            "end": 198.36,
+            "text": " I will tell you H2"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 198.36,
+            "end": 200.36,
+            "text": " I mean the main bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 200.36,
+            "end": 202.36,
+            "text": " And the secondary bookmarks"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 202.36,
+            "end": 204.36,
+            "text": " I will do something like this"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 204.36,
+            "end": 206.36,
+            "text": " And here I will"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 206.36,
+            "end": 208.36,
+            "text": " I will put some Alt shift"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 208.36,
+            "end": 210.36,
+            "text": " And I will do it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 210.36,
+            "end": 212.36,
+            "text": " I will not use screen cast mode"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 212.36,
+            "end": 214.36,
+            "text": " So I have done Alt shift"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 214.36,
+            "end": 216.36,
+            "text": " And the other level heading"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 216.36,
+            "end": 218.36,
+            "text": " This is the shortcut"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 218.36,
+            "end": 220.36,
+            "text": " You should know that if you press Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 220.36,
+            "end": 222.36,
+            "text": " And when you click here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 222.36,
+            "end": 224.36,
+            "text": " It will become a cursor"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 224.36,
+            "end": 226.36,
+            "text": " I will just click a cursor"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 226.36,
+            "end": 228.36,
+            "text": " But if I click on Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 228.36,
+            "end": 230.36,
+            "text": " And if I click on Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 230.36,
+            "end": 232.36,
+            "text": " I will come to the cursor"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 232.36,
+            "end": 234.36,
+            "text": " And I want to add all the books"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 234.36,
+            "end": 236.36,
+            "text": " And I will add Dash"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 236.36,
+            "end": 238.36,
+            "text": " I will write in some way"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 238.36,
+            "end": 240.36,
+            "text": " I have clicked here"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 240.36,
+            "end": 242.36,
+            "text": " And then click Alt"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 242.36,
+            "end": 244.36,
+            "text": " And I will get multiple cutters"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 244.36,
+            "end": 246.36,
+            "text": " And I will type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 246.36,
+            "end": 248.36,
+            "text": " And I will type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 248.36,
+            "end": 250.36,
+            "text": " And I will type whatever I want"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 250.36,
+            "end": 252.36,
+            "text": " And I will write it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 252.36,
+            "end": 254.36,
+            "text": " And then Jan發現"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 254.36,
+            "end": 256.36,
+            "text": " And send it"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 256.36,
+            "end": 258.36,
+            "text": " You have to remember"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 258.36,
+            "end": 260.36,
+            "text": " Kindly request"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 260.36,
+            "end": 262.36,
+            "text": " So make sure"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 262.36,
+            "end": 262.90000000000003,
+            "text": " You can see"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 262.90000000000003,
+            "end": 268.36,
+            "text": " Marina"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 268.36,
+            "end": 270.36,
+            "text": " This is my end"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 270.36,
+            "end": 272.36,
+            "text": " And then I will write"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 272.36,
+            "end": 274.36,
+            "text": " Which should be done"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 274.36,
+            "end": 276.36,
+            "text": " 1952"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 276.36,
+            "end": 278.36,
+            "text": " And then you fix"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 278.36,
+            "end": 280.36,
+            "text": " These treatments"
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 280.36,
+            "end": 290.36,
+            "text": " If you are using H6, you can use it as much as you want."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 290.36,
+            "end": 294.36,
+            "text": " I will duplicate the Alt Shift down."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 294.36,
+            "end": 296.36,
+            "text": " I will click Alt and click Alt."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 296.36,
+            "end": 300.36,
+            "text": " I will select all the shortcuts."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 300.36,
+            "end": 302.36,
+            "text": " I have added 2 shortcuts."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 302.36,
+            "end": 308.36,
+            "text": " I will click Backspace and then click Alt and then click H4."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 308.36,
+            "end": 318.36,
+            "text": " I will click H5 and then click H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 318.36,
+            "end": 320.36,
+            "text": " I will select H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 320.36,
+            "end": 326.36,
+            "text": " I will select H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 326.36,
+            "end": 332.36,
+            "text": " I will click H5 and then click H4."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 332.36,
+            "end": 342.36,
+            "text": " I will select H5 and then click H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 342.36,
+            "end": 350.36,
+            "text": " I will select H6."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 350.36,
+            "end": 360.36,
+            "text": " I will select H5 and then click H5."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 360.36,
+            "end": 370.36,
+            "text": " I will select H5 and then click H5."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 370.36,
+            "end": 380.36,
+            "text": " I have used H3 in this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 380.36,
+            "end": 384.36,
+            "text": " I hope you have understood."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 384.36,
+            "end": 394.36,
+            "text": " I will make beginner course."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 394.36,
+            "end": 404.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 404.36,
+            "end": 414.36,
+            "text": " I will react."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 414.36,
+            "end": 422.36,
+            "text": " I will react."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 422.36,
+            "end": 432.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 432.36,
+            "end": 440.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 440.36,
+            "end": 450.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 450.36,
+            "end": 460.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 460.36,
+            "end": 470.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 470.36,
+            "end": 478.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 478.36,
+            "end": 488.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 488.36,
+            "end": 496.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 496.36,
+            "end": 506.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 506.36,
+            "end": 514.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 514.36,
+            "end": 524.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 524.36,
+            "end": 532.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 532.36,
+            "end": 542.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 542.36,
+            "end": 550.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 550.36,
+            "end": 560.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 560.36,
+            "end": 568.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 568.36,
+            "end": 578.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 578.36,
+            "end": 586.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 586.36,
+            "end": 596.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 596.36,
+            "end": 604.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 604.36,
+            "end": 614.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 614.36,
+            "end": 622.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 622.36,
+            "end": 632.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 632.36,
+            "end": 640.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 640.36,
+            "end": 650.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 650.36,
+            "end": 658.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 658.36,
+            "end": 668.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 668.36,
+            "end": 676.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 676.36,
+            "end": 686.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 686.36,
+            "end": 694.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 694.36,
+            "end": 704.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 704.36,
+            "end": 712.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 712.36,
+            "end": 722.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 722.36,
+            "end": 730.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 730.36,
+            "end": 740.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 740.36,
+            "end": 748.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 748.36,
+            "end": 758.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 758.36,
+            "end": 766.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 766.36,
+            "end": 776.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 776.36,
+            "end": 784.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 784.36,
+            "end": 794.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 794.36,
+            "end": 804.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 804.36,
+            "end": 814.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 814.36,
+            "end": 824.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 824.36,
+            "end": 834.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 834.36,
+            "end": 844.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 844.36,
+            "end": 854.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 854.36,
+            "end": 864.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 864.36,
+            "end": 874.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 874.36,
+            "end": 884.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 884.36,
+            "end": 894.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 894.36,
+            "end": 904.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 904.36,
+            "end": 914.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 914.36,
+            "end": 924.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 924.36,
+            "end": 934.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 934.36,
+            "end": 942.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 942.36,
+            "end": 952.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 952.36,
+            "end": 962.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 962.36,
+            "end": 972.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 972.36,
+            "end": 982.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 982.36,
+            "end": 992.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 992.36,
+            "end": 1002.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1002.36,
+            "end": 1012.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1012.36,
+            "end": 1022.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1022.36,
+            "end": 1032.3600000000001,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1032.3600000000001,
+            "end": 1042.3600000000001,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1042.36,
+            "end": 1052.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1052.36,
+            "end": 1062.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1062.36,
+            "end": 1072.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1072.36,
+            "end": 1082.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1082.36,
+            "end": 1092.36,
+            "text": " I hope you liked my bookmark."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1092.36,
+            "end": 1102.36,
+            "text": " I hope you liked my bookmark."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1102.36,
+            "end": 1112.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1112.36,
+            "end": 1122.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1122.36,
+            "end": 1132.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1132.36,
+            "end": 1140.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1140.36,
+            "end": 1150.36,
+            "text": " I will show you how to do this exercise."
+        },
+        {
+            "number": "4",
+            "title": "Heading, Paragraphs and Links",
+            "start": 1170.36,
+            "end": 1180.36,
+            "text": " I will show you how to do this exercise."
+        }
+    ],
+    "text": " In today's video, I will tell you about the settings and paragraphs I will tell you about the anchor text If you have found this course awesome, then like this video Like and share it with your friends In this video, we will make a small project Which will be a bookmark website This bookmark website will help you to get all your favorite websites And you will be able to use it in actual use So let's start quickly In the comment, click the SIGMA BATCH OP Let's roll the intro So guys, as you can see, I have already made my computer screen And if you haven't even done playlist access yet, then you can access it One more thing I want to tell you guys Is that you will go to the post-itre on the github.com slash code So you will get the Github repo of the SIGMA webda course Now I have made all the videos of it and made a fullter And made a completely different filter So you will get it So you will get access from the source code And also in the description, I will put the videos of it So there is no problem with the github Now we will make a very basic website But it will be very important for us Because it will be our first useful website So we will not take much time I will make a new folder in this folder And in this case, I will put the video for it Because it is our fourth video So I will make it like this And then I will click on the open with code So that the folder is in our VS code After doing this, I will do the same Which we always do Index.html, main.css Here is Style.css and with that Script.js These are the three files we usually make If I write CSS, I will write here and write script I will write here But for now, I will write some things here In the document My bookmarks Okay, I will make the bookmark website And I will write code with that So all the titles you will see Now I will write here H1 What happens with H1? You can write it in your web page We talked about basic structure We said that it is HTML page HTML is equal to EN In EN, it is the value of the attribute In English, this is the content Search engines Or if any web page is linked It will know that in English It can parse this web page It will also know that your web page is in English Now here is the head Which is the metadata Which is the title Which is the page Which is the link of CSS All this information Body is the main content Body is the tag to put the heading Which is called H1 And I will write it in my bookmarks So if I write here My bookmarks So we will write this H1 tag And if I want to live here I will click here And after that I will open it I will do this And show it to my bookmarks Now H1 should always use it I wrote it directly in my bookmark Because I will tell the browser This is my heading And this is my first level heading Now I want to write in my bookmarks In two ways I want to write a main bookmark And a secondary bookmark So I will use H2 I mean the other level heading So if you wrote it If you have used Microsoft Word You will know what H1H2 is But if you don't know I will tell you H1 is your main level heading And the other level heading I will tell you H2 I mean the main bookmarks And the secondary bookmarks I will do something like this And here I will I will put some Alt shift And I will do it I will not use screen cast mode So I have done Alt shift And the other level heading This is the shortcut You should know that if you press Alt And when you click here It will become a cursor I will just click a cursor But if I click on Alt And if I click on Alt I will come to the cursor And I want to add all the books And I will add Dash I will write in some way I have clicked here And then click Alt And I will get multiple cutters And I will type whatever I want And I will type whatever I want And I will type whatever I want And I will write it And then Jan發現 And send it You have to remember Kindly request So make sure You can see Marina This is my end And then I will write Which should be done 1952 And then you fix These treatments If you are using H6, you can use it as much as you want. I will duplicate the Alt Shift down. I will click Alt and click Alt. I will select all the shortcuts. I have added 2 shortcuts. I will click Backspace and then click Alt and then click H4. I will click H5 and then click H6. I will select H6. I will select H6. I will click H5 and then click H4. I will select H5 and then click H6. I will select H6. I will select H5 and then click H5. I will select H5 and then click H5. I have used H3 in this exercise. I hope you have understood. I will make beginner course. I will show you how to do this exercise. I will react. I will react. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I hope you liked my bookmark. I hope you liked my bookmark. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise. I will show you how to do this exercise."
+}
